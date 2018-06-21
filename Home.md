@@ -1,9 +1,9 @@
 Welcome to the electron wiki!
 ## API SPlayerX
-* SPlayerX::getMediaInfo
+* splayerx::getMediaInfo
 ```javascript
 const electron = require('electron')
-electron.SPlayerX.getMediaInfo('/xxxx/xxxx.avi', (result)=>{
+electron. splayerx.getMediaInfo('/xxxx/xxxx.avi', (result)=>{
 
 })
 ```
