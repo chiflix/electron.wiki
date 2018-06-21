@@ -1,5 +1,5 @@
 Welcome to the electron wiki!
-## API SPlayerX
+## API splayerx
 * splayerx::getMediaInfo
 ```javascript
 const electron = require('electron')
